@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Money Manifestation</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: radial-gradient(circle at top, #f2ece8, #ded6d1);
+  font-family: Georgia, serif;
+  color: #444;
+  text-align: center;
+}
+
+/* HERO */
+.hero {
+  padding: 70px 20px 90px;
+}
+
+.avatar {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  object-fit: cover;
+  margin-bottom: 18px;
+}
+
+.name {
+  letter-spacing: 4px;
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+
+h1 {
+  font-size: 64px;
+  font-weight: 500;
+  line-height: 1.1;
+  margin-bottom: 25px;
+}
+
+.subtitle {
+  font-size: 14px;
+  max-width: 520px;
+  margin: 0 auto 12px;
+}
+
+.quote {
+  font-size: 13px;
+  opacity: 0.7;
+  margin-bottom: 35px;
+}
+
+.price-btn {
+  background: linear-gradient(135deg, #ff6a4d, #ff8a65);
+  color: white;
+  padding: 14px 36px;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+}
+
+/* DETAILS */
+.details {
+  background: linear-gradient(135deg, #7fbf8a, #5fb0a5);
+  margin: 0 auto;
+  max-width: 700px;
+  border-radius: 14px;
+  padding: 55px 25px;
+  color: white;
+}
+
+.date, .time {
+  letter-spacing: 3px;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.desc {
+  margin-top: 18px;
+  font-size: 14px;
+}
+
+.buy-btn {
+  margin-top: 32px;
+  padding: 14px 36px;
+  border: 1px solid white;
+  border-radius: 30px;
+  color: white;
+  background: transparent;
+  cursor: pointer;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+/* POSTER */
+.poster-section {
+  padding: 70px 20px 40px;
+}
+
+.poster-section img {
+  max-width: 420px;
+  width: 100%;
+  border-radius: 14px;
+}
+
+/* FINAL CTA */
+.final-cta {
+  padding: 40px 20px 80px;
+}
+
+.final-cta button {
+  background: linear-gradient(135deg, #ff6a4d, #ff8a65);
+  color: white;
+  padding: 16px 44px;
+  border-radius: 35px;
+  font-size: 15px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <img class="avatar" src="dadprofile.jpeg" alt="Profile">
+  <p class="name">SIVASANKAR REDDY ADURI</p>
+
+  <h1>Money<br>Manifestation</h1>
+
+  <p class="subtitle">
+    Attract Money and success effortlessly through the magic of manifestation.
+  </p>
+
+  <p class="quote">It's already yours – The Universe</p>
+
+  <button class="price-btn" onclick="openPayment()">
+    ₹99/- ↓
+  </button>
+</section>
+
+<!-- DETAILS -->
+<section class="details">
+  <p class="date">DATE: 4TH JANUARY 2026</p>
+  <p class="time">TIME: 10:30AM TO 12:30PM IST</p>
+
+  <p class="desc">
+    Manifest your dreams and make 2026 your best year
+  </p>
+
+  <p class="desc">
+    Learn techniques and practices to attract Money and Success through our Live session
+  </p>
+
+  <button class="buy-btn" onclick="openPayment()">
+    BUY NOW →
+  </button>
+</section>
+
+<!-- POSTER -->
+<section class="poster-section">
+  <img src="dad webinar.jpeg" alt="Money Manifestation Poster">
+</section>
+
+<!-- FINAL BUY NOW -->
+<section class="final-cta">
+  <button onclick="openPayment()">
+    BUY NOW
+  </button>
+</section>
+
+<script>
+const RAZORPAY_LINK = "https://rzp.io/rzp/dyo72OVR";
+
+function openPayment() {
+  window.open(RAZORPAY_LINK, "_blank");
+}
+</script>
+
+</body>
+</html>
